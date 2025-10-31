@@ -1,0 +1,8 @@
+# Ensure line endings are consistent
+* text=auto
+
+# Protect sensitive files
+*.env text !filter !diff
+*.env.local text !filter !diff
+lib/src/config/api_keys.dart text !filter !diff
+

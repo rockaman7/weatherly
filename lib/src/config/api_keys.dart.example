@@ -1,0 +1,8 @@
+// Copy this file to api_keys.dart and add your actual API key
+// DO NOT commit api_keys.dart to version control
+
+class ApiKeys {
+  // Get your API key from: https://openweathermap.org/api
+  static const String weatherApiKey = 'YOUR_API_KEY_HERE';
+}
+

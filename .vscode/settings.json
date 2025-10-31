@@ -1,0 +1,29 @@
+{
+  "java.configuration.updateBuildConfiguration": "off",
+  "java.import.gradle.enabled": false,
+  "java.import.gradle.wrapper.enabled": false,
+  "java.import.gradle.java.home": null,
+  "java.import.gradle.offline.enabled": false,
+  "java.configuration.maven.userSettings": null,
+  "java.configuration.checkProjectSettingsExclusions": false,
+  "java.project.referencedLibraries": [],
+  "java.project.sourcePaths": [],
+  "java.project.outputPath": null,
+  "gradle.nestedProjects": false,
+  "files.exclude": {
+    "**/.gradle": true,
+    "**/.idea": true
+  },
+  "files.watcherExclude": {
+    "**/.gradle/**": true,
+    "**/pub_cache/**": true,
+    "**/.pub-cache/**": true,
+    "**/AppData/Local/Pub/**": true
+  },
+  "search.exclude": {
+    "**/.gradle": true,
+    "**/pub_cache": true,
+    "**/.pub-cache": true,
+    "**/AppData/Local/Pub/Cache": true
+  }
+}
